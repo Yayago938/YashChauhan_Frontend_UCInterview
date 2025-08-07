@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.gamebox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(154, 154, 243);
+    color: rgb(255, 255, 119);
+    width: 60vw;
+    height: 70vh;
+    align-self: center;
+    margin: auto;
+    gap: 20px;
+}
+
+.hide {
+    display: none;
+    align-self: center;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.hint {
+    width: 60%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.guesses {
+    width: 60%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
